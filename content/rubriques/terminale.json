@@ -70,12 +70,62 @@
         {
           "code": "3",
           "titre": "Méthodes de suivi d’un titrage",
-          "ressources": []
+          "ressources": [
+            {
+              "type": "qcm",
+              "titre": "Les fondamentaux",
+              "niveau": 1,
+              "qcm": "tle-03-fondamentaux"
+            },
+            {
+              "type": "qcm",
+              "titre": "J’applique",
+              "niveau": 2,
+              "qcm": "tle-03-applique"
+            },
+            {
+              "type": "qcm",
+              "titre": "Comme en contrôle",
+              "niveau": 3,
+              "qcm": "tle-03-controle"
+            },
+            {
+              "type": "qcm",
+              "titre": "Le fil du chapitre",
+              "methode": true,
+              "qcm": "tle-03-fil"
+            }
+          ]
         },
         {
           "code": "4",
           "titre": "Évolution temporelle d’une transformation chimique",
-          "ressources": []
+          "ressources": [
+            {
+              "type": "qcm",
+              "titre": "Les fondamentaux",
+              "niveau": 1,
+              "qcm": "tle-04-fondamentaux"
+            },
+            {
+              "type": "qcm",
+              "titre": "J’applique",
+              "niveau": 2,
+              "qcm": "tle-04-applique"
+            },
+            {
+              "type": "qcm",
+              "titre": "Comme en contrôle",
+              "niveau": 3,
+              "qcm": "tle-04-controle"
+            },
+            {
+              "type": "qcm",
+              "titre": "Le fil du chapitre",
+              "methode": true,
+              "qcm": "tle-04-fil"
+            }
+          ]
         },
         {
           "code": "5",
