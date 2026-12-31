@@ -130,7 +130,32 @@
         {
           "code": "5",
           "titre": "Évolution temporelle d’une transformation nucléaire",
-          "ressources": []
+          "ressources": [
+            {
+              "type": "qcm",
+              "titre": "Les fondamentaux",
+              "niveau": 1,
+              "qcm": "tle-05-fondamentaux"
+            },
+            {
+              "type": "qcm",
+              "titre": "J’applique",
+              "niveau": 2,
+              "qcm": "tle-05-applique"
+            },
+            {
+              "type": "qcm",
+              "titre": "Comme en contrôle",
+              "niveau": 3,
+              "qcm": "tle-05-controle"
+            },
+            {
+              "type": "qcm",
+              "titre": "Le fil du chapitre",
+              "methode": true,
+              "qcm": "tle-05-fil"
+            }
+          ]
         }
       ]
     },
@@ -344,14 +369,34 @@
       "theme": "3. Conversions et transferts d’énergie",
       "postits": [
         {
-          "code": "15",
-          "titre": "Étude d’un système thermodynamique",
-          "ressources": []
-        },
-        {
-          "code": "16",
-          "titre": "Bilans d’énergie thermique",
-          "ressources": []
+          "code": "15-16",
+          "titre": "Étude d’un système thermodynamique et bilans d’énergie thermique",
+          "ressources": [
+            {
+              "type": "qcm",
+              "titre": "Les fondamentaux",
+              "niveau": 1,
+              "qcm": "tle-15-fondamentaux"
+            },
+            {
+              "type": "qcm",
+              "titre": "J’applique",
+              "niveau": 2,
+              "qcm": "tle-15-applique"
+            },
+            {
+              "type": "qcm",
+              "titre": "Comme en contrôle",
+              "niveau": 3,
+              "qcm": "tle-15-controle"
+            },
+            {
+              "type": "qcm",
+              "titre": "Le fil du chapitre",
+              "methode": true,
+              "qcm": "tle-15-fil"
+            }
+          ]
         }
       ]
     },
@@ -431,7 +476,32 @@
         {
           "code": "21",
           "titre": "Évolutions temporelles dans un circuit capacitif",
-          "ressources": []
+          "ressources": [
+            {
+              "type": "qcm",
+              "titre": "Les fondamentaux",
+              "niveau": 1,
+              "qcm": "tle-21-fondamentaux"
+            },
+            {
+              "type": "qcm",
+              "titre": "J’applique",
+              "niveau": 2,
+              "qcm": "tle-21-applique"
+            },
+            {
+              "type": "qcm",
+              "titre": "Comme en contrôle",
+              "niveau": 3,
+              "qcm": "tle-21-controle"
+            },
+            {
+              "type": "qcm",
+              "titre": "Le fil du chapitre",
+              "methode": true,
+              "qcm": "tle-21-fil"
+            }
+          ]
         }
       ]
     }
